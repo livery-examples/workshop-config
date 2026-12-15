@@ -1,0 +1,29 @@
+# Organisation-level workshop-config for https://github.com/livery-examples.
+
+[enforced.forge]
+kind = "github"
+owner = "livery-examples"
+
+[enforced.ci]
+host = "github-actions"
+
+[enforced.ci.platform-runners]
+linux = "ubuntu-latest"
+macos = "macos-latest"
+windows = "windows-latest"
+
+[defaults.dependencies]
+exclude-newer = "30d"
+exclude-newer-allow = ["livery-*"]
+
+[defaults.registries]
+oidc = false
+
+[[defaults.registries.python]]
+store = "releases"
+
+[defaults.cloudflare]
+account-id = "f358c854f4f7b3fb4c55b9ef3a399560"
+
+[enforced.ssh]
+enabled = false
