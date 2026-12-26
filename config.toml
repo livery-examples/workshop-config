@@ -22,6 +22,9 @@ oidc = false
 [[defaults.registries.python]]
 store = "releases"
 
+[[defaults.registries.cargo]]
+store = "releases"
+
 [defaults.cloudflare]
 account-id = "f358c854f4f7b3fb4c55b9ef3a399560"
 
