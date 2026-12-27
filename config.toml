@@ -12,6 +12,10 @@ linux = "ubuntu-latest"
 macos = "macos-latest"
 windows = "windows-latest"
 
+[defaults.ci]
+audit-every = "off"
+maintenance-every = "1d"
+
 [defaults.dependencies]
 exclude-newer = "30d"
 exclude-newer-allow = ["livery-*"]
